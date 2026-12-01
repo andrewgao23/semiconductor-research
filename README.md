@@ -1,6 +1,13 @@
 # semiconductor-research
 ## Background
 My research focuses on using 2D materials like graphene for heterogeneous integration of 3D materials for applications in opto-electronic devices such as micro-LEDs.
+<br><br>
+Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach instead utilizes combinations of materials for increased functionality compared to silicon: III-N and III-V compounds for light emission, high-frequency and high-power operation, and 2D materials for ultrathin channels, interconnects, and heat spreading. 
+<br><br>
+However, conventional epitaxy needs lattice-matched substrates and high growth temperatures that destroy CMOS circuitry underneath, and wafer bonding relies on adhesives that make repair and alignment difficult.
+<br><br>
+Instead, we use 2D materials that have strong in-plane bonds and only weak van der Waals bonds out of plane. Because a VDW interface does not require lattice matching or covalent bonding, a freestanding 3D device or film can be placed onto a 2D surface at low temperature, and the 2D layer can stay functional underneath it.
+<br><br>
 
 <br><br>
 ## Wet-chemical handling
