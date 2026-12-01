@@ -1,6 +1,7 @@
 # semiconductor-research
 ## Background
-The lab I work in focuses on using 2D materials like graphene for heterogeneous integration of 3D materials for applications in opto-electronic devices such as micro-LEDs.
+My research focuses on using 2D materials like graphene for heterogeneous integration of 3D materials for applications in opto-electronic devices such as micro-LEDs.
+
 <br><br>
 ## Wet-chemical handling
 Wet graphene transfer isolates the 2D film from the copper substrate it was grown on.
