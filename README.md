@@ -1,4 +1,9 @@
 # semiconductor-research
+## Contents
+1. [Background](#background)
+2. [Wet-chemical handling](#wet-chemical-handling)
+3. [Physical vapor deposition](#physical-vapor-deposition)
+<br><br>
 ## Background
 My research focuses on using 2D materials like graphene for heterogeneous integration of 3D materials for applications in opto-electronic devices such as micro-LEDs.
 <br><br>
@@ -11,6 +16,8 @@ Moore's law for shrinking silicon transistors is running into physical and econo
 However, conventional epitaxy needs lattice-matched substrates and high growth temperatures that destroy CMOS circuitry underneath, and wafer bonding relies on adhesives that make alignment difficult.
 <br><br>
 Instead, we use 2D materials that have strong in-plane bonds and only weak van der Waals bonds out of plane. Because a VDW interface does not require lattice matching or covalent bonding, a freestanding 3D device or film can be placed onto a 2D surface at low temperature, and the 2D layer can stay functional underneath it.
+<br><br>
+Graphene is a single sheet of sp2-bonded carbon. It has a semi-metallic band structure with no bandgap, which makes it useful as a thin conductive layer. As described in [Lee et al.](), multilayer graphene acts as a back-gating interconnect line underneath GaN transistors and as a heat path.
 <br><br>
 ## Wet-chemical handling
 Wet graphene transfer isolates the 2D film from the copper substrate it was grown on.
