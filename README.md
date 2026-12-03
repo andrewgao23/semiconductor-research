@@ -4,7 +4,7 @@ My research focuses on using 2D materials like graphene for heterogeneous integr
 <br><br>
 Currently, I facilitate graphene transfer and physical vapor deposition to stack 3D materials using a 2D film as an interconnect. A diagram of the process is shown below:
 <br><br>
-<img width="3030" height="1669" alt="image" src="https://github.com/user-attachments/assets/f6148d41-3eac-4003-ba03-00221bfe5a42" />
+<img width="1690" height="931" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
 <br><br>
 Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach instead utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
 <br><br>
