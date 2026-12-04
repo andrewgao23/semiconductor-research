@@ -71,7 +71,11 @@ The QCM sits at a different position than the sample, so it sees a different flu
 Rotation averages out flux non-uniformity across the sample, improving thickness uniformity.
 <br><br>
 ### Sputtering
+In sputtering, Ar gas is ionized into a plasma, and Ar+ ions accelerate into a target, knocking atoms loose that then deposit on the substrate. There are generally two kinds of sputtering; DC and RF sputtering.
+<br><br>
+DC power works for conductive targets such as Ni. An insulating target would charge up under DC bias and extinguish the plasma, so oxides use RF power, which alternates polarity and avoids net charge build-up. Standard operating procedure calls for higher power for DC and a much lower, tightly limited power for RF, raised in small steps while monitoring reflected power until it reads zero (impedance matching). The Ar pressure controls how many collisions sputtered atoms undergo on the way to the substrate. Sputtered atoms arrive with more energy than evaporated ones, which typically improves adhesion and film density.
 
 ## Exfoliation and stress calculation
 Exfoliation is the breaking off of deposited material from a substrate, often in a peeling fashion. Different ways of exfoliation include water and acetone (through surface tension), physical contact through a tweezer or other equipment, and spontaneous exfoliation, where a sample will peel by itself with no external interaction. Exfoliation sensitivity will depend on stress, which depends on the pressure and thickness of the deposition. Stress is calculated through measurements via microscope.
 <br><br>
+At low working pressure, energetic particles hit the growing film, yielding dense, compressively stressed films. At higher pressure, atoms are thermalized by collisions and films tend to be more porous and tensile. Stored elastic energy per unit area scales with film thickness, so thicker films are closer to the delamination threshold. 
