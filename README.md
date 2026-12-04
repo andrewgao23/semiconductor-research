@@ -44,7 +44,7 @@ Wet graphene transfer isolates the 2D film from the copper substrate it was grow
 ## Physical vapor deposition
 PVD coats a substrate sample in material of a specified thickness. The material is converted to vapor in vacuum, travels to the substrate, and condenses as a thin film.
 <br><br>
-<img width="1047" height="820" alt="image" src="https://github.com/user-attachments/assets/bb2ac58b-bc1c-4ebf-80dd-dbebd888e2a9" />
+<img width="595" height="547" alt="image" src="https://github.com/user-attachments/assets/8555df4a-4657-423d-a97d-00f237edebb4" />
 <br><br>
 ### Procedure
 1. Load: Samples are secured to the chuck with Kapton tape, with every hole in the chuck covered so metal cannot deposit through it onto the heater. The load-lock is vented, loaded, and pumped before the gate valve will open. The chuck is then moved into the main chamber and released onto the holder, where the main chamber is then pumped down as well.
@@ -52,10 +52,11 @@ PVD coats a substrate sample in material of a specified thickness. The material 
 3. Condition the source (pre-deposit): With the main shutter closed, the source is brought up to rate and about 100 Å is deposited onto the shutter to burn off surface contaminants and oxide and to stabilize the rate. The shutter is then opened, the thickness is zeroed, and deposition runs to the target thickness.
 4. Shut down and unload. The source is ramped down gradually, shutters are closed, and the sample is retrieved through the load-lock in the reverse order of loading. If the main chamber must be opened, the SOP calls for waiting at least 30 minutes after deposition for cooldown unless the source will be oxidized.
 <br><br>
-<img width="595" height="547" alt="image" src="https://github.com/user-attachments/assets/8555df4a-4657-423d-a97d-00f237edebb4" />
-<br><br>
+
 ### E-beam evaporation
 In e-beam evaporation, a high-voltage electron beam is steered onto a crucible of source material. The beam's kinetic energy becomes heat, the surface melts or sublimes, and vapor travels in a straight line to the substrate.
+<br><br>
+<img width="1047" height="820" alt="image" src="https://github.com/user-attachments/assets/bb2ac58b-bc1c-4ebf-80dd-dbebd888e2a9" />
 <br><br>
 High vacuum is required for film quality. At low pressures, the mean free path of a gas molecule is many meters, much longer than the source-to-substrate distance, so evaporated atoms arrive without scattering and with little reaction with background gas; oxygen and water would otherwise contaminate the film.
 <br><br>
