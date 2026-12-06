@@ -13,7 +13,7 @@ Currently, I facilitate graphene transfer and physical vapor deposition to stack
 <br><br>
 <img width="1690" height="931" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
 <br><br>
-Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach instead utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
+Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach, as described in [Lee et al.](Advanced-Materials-2025-Lee-Scalable-Van-Der-Waals-Integration-of-III‐N-Devices-Over-2D-Materials-for-CMOS‐Compatible-Architectures.pdf), utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
 <br><br>
 However, conventional epitaxy needs lattice-matched substrates and high growth temperatures that destroy CMOS circuitry underneath, and wafer bonding relies on adhesives that make alignment difficult.
 <br><br>
