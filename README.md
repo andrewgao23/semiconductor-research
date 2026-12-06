@@ -5,13 +5,13 @@
 3. [Physical vapor deposition](#physical-vapor-deposition)
 <br><br>
 ## Background
-<img width="1212" height="851" alt="image" src="https://github.com/user-attachments/assets/567de702-547f-49ad-8514-e68f727921cf" />
+<img width="606" height="425" alt="image" src="https://github.com/user-attachments/assets/567de702-547f-49ad-8514-e68f727921cf" />
 <br><br>
 My research focuses on using 2D materials like graphene for heterogeneous integration of 3D materials for applications in opto-electronic devices such as micro-LEDs.
 <br><br>
 Currently, I facilitate graphene transfer and physical vapor deposition to stack 3D materials using a 2D film as an interconnect. A diagram of the process is shown below:
 <br><br>
-<img width="845" height="465" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
+<img width="1690" height="931" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
 <br><br>
 Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach instead utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
 <br><br>
