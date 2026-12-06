@@ -33,7 +33,7 @@ III-N materials are wide-bandgap semiconductors, which have high breakdown field
 ## Wet-chemical handling
 Wet graphene transfer isolates the 2D film from the copper substrate it was grown on. Graphene is one atom thick and cannot support itself, so it needs a temporary carrier. Commercial CVD graphene grows on both sides of the copper foil, and the front side has better crystalline quality than the back. The copper has to be dissolved away to free the film.
 <br><br>
-<img width="887" height="621" alt="image" src="https://github.com/user-attachments/assets/c4766a2f-f9ad-4626-ad36-f8514d14479f" />
+<img width="591" height="414" alt="image" src="https://github.com/user-attachments/assets/c4766a2f-f9ad-4626-ad36-f8514d14479f" />
 <br><br>
 <img width="1012" height="543" alt="image" src="https://github.com/user-attachments/assets/7a772509-ae40-44dd-ab24-a3676712f2ca" />
 <br><br>
