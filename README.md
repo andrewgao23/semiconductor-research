@@ -13,7 +13,7 @@ Currently, I facilitate graphene transfer and physical vapor deposition to stack
 <br><br>
 <img width="1690" height="931" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
 <br><br>
-Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach, as described in [Lee et al](Advanced-Materials-2025-Lee-Scalable-Van-Der-Waals-Integration-of-III‐N-Devices-Over-2D-Materials-for-CMOS‐Compatible-Architectures.pdf) , utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
+Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach, as described in [Lee et al.](Advanced-Materials-2025-Lee-Scalable-Van-Der-Waals-Integration-of-III‐N-Devices-Over-2D-Materials-for-CMOS‐Compatible-Architectures.pdf), utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
 <br><br>
 However, conventional epitaxy needs lattice-matched substrates and high growth temperatures that destroy CMOS circuitry underneath, and wafer bonding relies on adhesives that make alignment difficult.
 <br><br>
@@ -23,9 +23,9 @@ Film delamination depends on the relationship between the energy available to sp
 <br><br>
 
 ### 2D materials
-Graphene is a single sheet of sp2-bonded carbon. It has a semi-metallic band structure with no bandgap, which makes it useful as a thin conductive layer. As described in [Lee et al](Advanced-Materials-2025-Lee-Scalable-Van-Der-Waals-Integration-of-III‐N-Devices-Over-2D-Materials-for-CMOS‐Compatible-Architectures.pdf), multilayer graphene acts as a back-gating interconnect line underneath GaN transistors and as a heat path.
+Graphene is a single sheet of sp2-bonded carbon. It has a semi-metallic band structure with no bandgap, which makes it useful as a thin conductive layer. Multilayer graphene acts as a back-gating interconnect line underneath GaN transistors and as a heat path.
 <br><br>
-Other 2D materials include transition-metal layered semiconductors like WS2 and insulating dielectrics like hBN. In the monolayer limit, transition-metal semiconductors become direct-gap, which is why photoluminescence can be used to test if a sample is monolayer. As described in [Shim et al](Nanomaterials-2018-Shim-Controlled-crack-propagation-for-atomic-precision-handling-of-wafer-scale-2D-materials.pdf), we see a strong PL peak near 1.99 eV for monolayer WS2 versus a weak response from multi-layered WS2. Insulating 2D layers reduce hysteresis and improve optical quality when used to encapsulate or support a 2D semiconductor.
+Other 2D materials include transition-metal layered semiconductors like WS2 and insulating dielectrics like hBN. In the monolayer limit, transition-metal semiconductors become direct-gap, which is why photoluminescence can be used to test if a sample is monolayer. As described in [Shim et al.](Nanomaterials-2018-Shim-Controlled-crack-propagation-for-atomic-precision-handling-of-wafer-scale-2D-materials.pdf), we see a strong PL peak near 1.99 eV for monolayer WS2 versus a weak response from multi-layered WS2. Insulating 2D layers reduce hysteresis and improve optical quality when used to encapsulate or support a 2D semiconductor.
 <br><br>
 ### III-N semiconductors
 III-N materials are wide-bandgap semiconductors, which have high breakdown field. They are used in high-power, high-frequency transistors like GaN HEMTs, as well as high-frequency photo-emitters like blue GaN micro-LEDs.
