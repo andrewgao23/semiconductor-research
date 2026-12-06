@@ -11,7 +11,7 @@ My research focuses on using 2D materials like graphene for heterogeneous integr
 <br><br>
 Currently, I facilitate graphene transfer and physical vapor deposition to stack 3D materials using a 2D film as an interconnect. A diagram of the process is shown below:
 <br><br>
-<img width="1690" height="931" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
+<img width="845" height="465" alt="image" src="https://github.com/user-attachments/assets/f4e8c183-dabc-4363-9251-e6c8aaf1cfda" />
 <br><br>
 Moore's law for shrinking silicon transistors is running into physical and economic limits. The "More than Moore" approach instead utilizes combinations of materials for increased functionality compared to silicon. III-N and III-V compounds are used for optical, high-frequency and high-power applications; 2D materials are used as interconnects.
 <br><br>
@@ -35,7 +35,7 @@ Wet graphene transfer isolates the 2D film from the copper substrate it was grow
 <br><br>
 <img width="591" height="414" alt="image" src="https://github.com/user-attachments/assets/c4766a2f-f9ad-4626-ad36-f8514d14479f" />
 <br><br>
-<img width="1012" height="543" alt="image" src="https://github.com/user-attachments/assets/7a772509-ae40-44dd-ab24-a3676712f2ca" />
+<img width="674" height="362" alt="image" src="https://github.com/user-attachments/assets/7a772509-ae40-44dd-ab24-a3676712f2ca" />
 <br><br>
 ### Procedure
 1. Foil cutting: Cut graphene/Cu/graphene foil with a guillotine cutter on clean glassine paper
