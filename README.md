@@ -3,6 +3,7 @@
 1. [Background](#background)
 2. [Wet-chemical handling](#wet-chemical-handling)
 3. [Physical vapor deposition](#physical-vapor-deposition)
+4. [Exfoliation and stress calculation](#exfoliation-and-stress-calculation)
 <br><br>
 ## Background
 <img width="606" height="425" alt="image" src="https://github.com/user-attachments/assets/567de702-547f-49ad-8514-e68f727921cf" />
