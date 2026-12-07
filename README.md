@@ -62,22 +62,22 @@ In e-beam evaporation, a high-voltage electron beam is steered onto a crucible o
 <br><br>
 High vacuum is required for film quality. At low pressures, the mean free path of a gas molecule is many meters, much longer than the source-to-substrate distance, so evaporated atoms arrive without scattering and with little reaction with background gas; oxygen and water would otherwise contaminate the film.
 <br><br>
-Source power is raised slowly. The SOP ramps source power in small increments (about 0.5% steps, no faster than about 1% per minute, and even smaller steps for materials such as Zn, Sn, Cr, and oxides). Fast heating causes thermal shock and spitting in the charge. Some materials (Cr, Zn, oxides) sublimate without fully melting, so a sudden power increase can drive the beam through the crucible.
+Source power is raised slowly. The SOP ramps source power in increments of 0.5% steps, at about 1% per minute, with even smaller steps for materials such as Zn, Sn, Cr, and oxides. Fast heating causes thermal shock and spitting in the charge. Also, some materials like Cr, Zn, and oxides sublimate without fully melting, so a sudden power increase can drive the beam through the crucible.
 <br><br>
-The beam is swept. A sweep pattern spreads the beam over the source so it heats uniformly, which stabilizes the evaporation rate and protects the crucible.
-<br><br>
-Target rates are about 1 to 2 Å/s. Slow, steady growth gives dense, smooth films with controlled microstructure, which also controls residual stress (see the exfoliation section).
-<br><br>
-The QCM sits at a different position than the sample, so it sees a different flux. The tooling factor scales the QCM reading to the true thickness on the sample.
-<br><br>
-Rotation averages out flux non-uniformity across the sample, improving thickness uniformity.
+A sweep pattern spreads the beam over the source so it heats uniformly, which stabilizes the evaporation rate and protects the crucible. Target rates are about 1 to 2 Å/s. Slow, steady growth gives dense, smooth films with controlled microstructure, which also controls residual stress (covered in the exfoliation section).
 <br><br>
 ### Sputtering
 In sputtering, Ar gas is ionized into a plasma, and Ar+ ions accelerate into a target, knocking atoms loose that then deposit on the substrate. There are generally two kinds of sputtering; DC and RF sputtering.
 <br><br>
-DC power works for conductive targets such as Ni. An insulating target would charge up under DC bias and extinguish the plasma, so oxides use RF power, which alternates polarity and avoids net charge build-up. Standard operating procedure calls for higher power for DC and a much lower, tightly limited power for RF, raised in small steps while monitoring reflected power until it reads zero (impedance matching). The Ar pressure controls how many collisions sputtered atoms undergo on the way to the substrate. Sputtered atoms arrive with more energy than evaporated ones, which typically improves adhesion and film density.
+DC power works for conductive targets such as Ni. An insulating target would charge up under DC bias and extinguish the plasma, so oxides use RF power, which alternates polarity and avoids net charge build-up. Standard operating procedure calls for higher power for DC and a much lower power for RF, raised in small steps while monitoring reflected power until it reads zero; the impedance matched state. The Ar pressure controls how many collisions sputtered atoms go through on the way to the substrate. Sputtered atoms arrive with more energy than evaporated ones, which typically improves adhesion and film density.
 
 ## Exfoliation and stress calculation
 Exfoliation is the breaking off of deposited material from a substrate, often in a peeling fashion. Different ways of exfoliation include water and acetone (through surface tension), physical contact through a tweezer or other equipment, and spontaneous exfoliation, where a sample will peel by itself with no external interaction. Exfoliation sensitivity will depend on stress, which depends on the pressure and thickness of the deposition. Stress is calculated through measurements via microscope.
 <br><br>
-At low working pressure, energetic particles hit the growing film, yielding dense, compressively stressed films. At higher pressure, atoms are thermalized by collisions and films tend to be more porous and tensile. Stored elastic energy per unit area scales with film thickness, so thicker films are closer to the delamination threshold. 
+At low working pressure, energetic particles hit the growing film, yielding dense, compressively stressed films. At higher pressure, atoms are thermalized by collisions and films tend to be more porous and tensile. Stored elastic energy per unit area scales with film thickness, so thicker films are closer to the delamination threshold. The adhesion between the film and substrate will also depend on the material itself. Kang and Kim's papers use an Au-Si interface with unusually low adhesion energy so that an Au film can be deliberately peeled, and they then use a thin Au layer as a "debonding layer." Shim's paper uses a 600 nm Ni film on a 2D stack acts as an "atomic-scale adhesive" and handle, because the 2D-Ni interface is much tougher than the interlayer VDW bonds in the 2D material. 
+<br><br>
+<img width="384" height="512" alt="image" src="https://github.com/user-attachments/assets/165a8226-4060-4599-9421-c6b0275f316c" />
+
+
+
+
