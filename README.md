@@ -77,7 +77,10 @@ Exfoliation is the breaking off of deposited material from a substrate, often in
 At low working pressure, energetic particles hit the growing film, yielding dense, compressively stressed films. At higher pressure, atoms are thermalized by collisions and films tend to be more porous and tensile. Stored elastic energy per unit area scales with film thickness, so thicker films are closer to the delamination threshold. The adhesion between the film and substrate will also depend on the material itself. Kang and Kim's papers use an Au-Si interface with unusually low adhesion energy so that an Au film can be deliberately peeled, and they then use a thin Au layer as a "debonding layer." Shim's paper uses a 600 nm Ni film on a 2D stack acts as an "atomic-scale adhesive" and handle, because the 2D-Ni interface is much tougher than the interlayer VDW bonds in the 2D material. 
 <br><br>
 <img width="384" height="512" alt="image" src="https://github.com/user-attachments/assets/165a8226-4060-4599-9421-c6b0275f316c" />
-
+<br><br>
+With so many complex variables to controlled delamination, why don't we deposit directly onto a 2D interface? It can seem counterintuitive to carefully deposit a film onto a substrate and then remove it, risking jeapordizing the quality of the sample. 
+<br><br>
+A clean 2D film has no dangling bonds, which is why VDW stacking works, but it also means atoms landing on it do not nucleate and grow well. [Shim et al.](Nanomaterials-2018-Shim-Controlled-crack-propagation-for-atomic-precision-handling-of-wafer-scale-2D-materials.pdf) point to the high nucleation barrier on 2D materials as a core obstacle to controlling layer number by direct growth. Additionally, 2D films are incredibly thin, and deposition can damage a the one-atom layer of a 2D film. Sputtering in particular delivers energetic ions and atoms that easily break through the material. Evaporation is gentler but still heats the sample and can leave defects. Finally, direct deposition locks in the deposition properties to the specific device. By isolating steps, the film be made under optimal conditions and then judged before it is committed to a device, reducing risk and increasing quality.
 
 
 
